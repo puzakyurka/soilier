@@ -1,0 +1,25 @@
+{
+    "name": "Gregory Villarreal",
+    "age": 64,
+    "address": {
+        "street": "White Ports",
+        "city": "Lake Tammyside",
+        "state": "Iowa",
+        "zip": "56258"
+    },
+    "contact": {
+        "phone": "3533337102",
+        "servicePhone": "800602688"
+    },
+    "birthday": "1961-18-01",
+    "ip": "35.45.176.229",
+    "foo": "bar",
+    "profile": {
+        "about": "Later smile stuff range relate almost. Turn rich amount another thing edge set. Yes station degree.\nBring along table dinner.\nImprove song much future. Physical hear way different.",
+        "bio": "Boy social help her month specific voice. Leader three now budget. Economic do market."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
