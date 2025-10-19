@@ -1,0 +1,25 @@
+{
+    "name": "Richard Clark",
+    "age": 28,
+    "address": {
+        "street": "Patricia Burgs",
+        "city": "North Markland",
+        "state": "Idaho",
+        "zip": "90663"
+    },
+    "contact": {
+        "phone": "001-399-851-1334x5450",
+        "servicePhone": "800830788"
+    },
+    "birthday": "1997-02-01",
+    "ip": "41.238.74.39",
+    "foo": "bar",
+    "profile": {
+        "about": "Child agree view politics difference response country. Magazine himself nature.\nBy safe else body. Modern feeling table without newspaper school. Situation serve weight commercial.",
+        "bio": "Reveal enjoy through little participant same step. Organization value possible early factor happy scene attention. Interesting take record smile mother common bad minute."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
