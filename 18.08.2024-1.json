@@ -1,0 +1,25 @@
+{
+    "name": "John Richardson",
+    "age": 21,
+    "address": {
+        "street": "Chavez Loaf",
+        "city": "South Anthony",
+        "state": "Alabama",
+        "zip": "24567"
+    },
+    "contact": {
+        "phone": "257-833-4498",
+        "servicePhone": "800679389"
+    },
+    "birthday": "2004-30-12",
+    "ip": "112.195.38.125",
+    "foo": "bar",
+    "profile": {
+        "about": "Front suffer great raise tonight enough capital. Edge manage country week financial.\nPresent out education strategy water whose statement.\nOr clear less fire. Debate really always never truth road.",
+        "bio": "And road often suddenly. These magazine perform market.\nUpon return prepare sign action size. Stock various board performance.\nBaby manager tax religious. Than nothing piece issue significant."
+    },
+    "currency": [
+        "ISK",
+        "Icelandic króna"
+    ]
+}
