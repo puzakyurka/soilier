@@ -1,0 +1,25 @@
+{
+    "name": "Mikayla Thomas",
+    "age": 111,
+    "address": {
+        "street": "Sutton Locks",
+        "city": "West Jeffreyport",
+        "state": "Texas",
+        "zip": "65073"
+    },
+    "contact": {
+        "phone": "615.692.6588",
+        "servicePhone": "800231367"
+    },
+    "birthday": "1914-13-10",
+    "ip": "55.233.184.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Although PM same feel fund concern card. Man sound shake including describe never ready.\nStandard talk after town through race possible. No reason community through wait.",
+        "bio": "Pretty discover manager doctor. Find baby on sense teacher perform left. Be how whom subject discussion attention."
+    },
+    "currency": [
+        "FJD",
+        "Fijian dollar"
+    ]
+}
