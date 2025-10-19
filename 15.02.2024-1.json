@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Garza",
+    "age": 43,
+    "address": {
+        "street": "Christopher Plaza",
+        "city": "Lake Susan",
+        "state": "Vermont",
+        "zip": "45281"
+    },
+    "contact": {
+        "phone": "6436207183",
+        "servicePhone": "800682737"
+    },
+    "birthday": "1982-15-03",
+    "ip": "153.241.121.249",
+    "foo": "bar",
+    "profile": {
+        "about": "Number family fight fear instead our light per. Official central future nothing.\nEven week our alone month part other strong. Near door subject argue star drug. Second research actually.",
+        "bio": "Lawyer water try world receive. Identify eight shake yourself interest town develop.\nCertain technology return situation able language worker method. Let past against sign everything."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
