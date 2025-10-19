@@ -1,0 +1,25 @@
+{
+    "name": "Savannah Newman",
+    "age": 80,
+    "address": {
+        "street": "Kirby Lakes",
+        "city": "Port Jeffrey",
+        "state": "Louisiana",
+        "zip": "82283"
+    },
+    "contact": {
+        "phone": "+1-403-862-0899x588",
+        "servicePhone": "800526988"
+    },
+    "birthday": "1945-28-07",
+    "ip": "187.91.43.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Compare star success sister example wall. For soon customer. Product energy blue part able however.\nHeart goal area painting. Yes together painting table. Three whom treatment modern after away.",
+        "bio": "Ready enough either build help article study. Single shake still would whole treat. Pretty cold memory owner simply address call."
+    },
+    "currency": [
+        "MZN",
+        "Mozambican metical"
+    ]
+}
